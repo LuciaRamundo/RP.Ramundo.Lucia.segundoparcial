@@ -1,0 +1,30 @@
+[
+  {
+    "advertencia": "Inflamable",
+    "nombre": "Desengrasante Ultra",
+    "concentracion": "94%",
+    "vencimiento": "2025-12-19",
+    "tipo": "Químico"
+  },
+  {
+    "etiquetaEcologica": "Biodegradable",
+    "nombre": "Jabón Natural",
+    "concentracion": "200 ml",
+    "vencimiento": "2026-02-04",
+    "tipo": "Ecológico"
+  },
+  {
+    "advertencia": "Corrosivo",
+    "nombre": "Desinfectante Ultra Max",
+    "concentracion": "1 L",
+    "vencimiento": "2026-01-24",
+    "tipo": "Químico"
+  },
+  {
+    "etiquetaEcologica": "Aprobado por INTA",
+    "nombre": "Limpiador Floral",
+    "concentracion": "500 ml",
+    "vencimiento": "2025-12-11",
+    "tipo": "Ecológico"
+  }
+]
